@@ -72,3 +72,4 @@ export default defineConfig([
 ])
 ```
 # muslim-companion
+# muslim-companion
